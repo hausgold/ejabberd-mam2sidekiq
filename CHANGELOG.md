@@ -1,5 +1,9 @@
 ### next
 
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 2.9.0
+
 * Upgraded PostgreSQL to 18.7 (#60)
 
 ### 2.8.0
