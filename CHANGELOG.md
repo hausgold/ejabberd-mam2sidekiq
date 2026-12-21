@@ -1,6 +1,6 @@
 ### next
 
-* TODO: Replace this bullet point with an actual description of a change.
+* Upgraded Valkey to 9.2 (#61)
 
 ### 2.9.0
 
