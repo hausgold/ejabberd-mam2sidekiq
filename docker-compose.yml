@@ -1,6 +1,6 @@
 services:
   redis:
-    image: valkey/valkey:9.1
+    image: valkey/valkey:9.2
     network_mode: bridge
 
   db:
