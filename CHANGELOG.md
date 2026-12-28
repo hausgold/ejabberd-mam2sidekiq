@@ -1,6 +1,6 @@
 ### next
 
-* TODO: Replace this bullet point with an actual description of a change.
+* Upgraded to ruby 4.1 (#62)
 
 ### 2.10.0
 
